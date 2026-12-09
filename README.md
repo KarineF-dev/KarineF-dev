@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./assets/header.svg" alt="Ficha da treinadora Karine ao lado de um quarto em pixel art com chuva caindo lá fora" width="100%">
 </p>
@@ -19,7 +20,7 @@
 <p align="left">
   <a href="https://github.com/KarineF-dev/agente-financeiro"><img src="./assets/item_agente.svg" alt="Agente financeiro: agente de IA em Python com tool use" width="49%"></a>
   <a href="https://github.com/KarineF-dev/detector-anomalias"><img src="./assets/item_anomalias.svg" alt="Detector de anomalias: detecção de fraude com Random Forest, XGBoost e SHAP" width="49%"></a>
-  <a href="https://github.com/KarineF-dev/mappet"><img src="./assets/item_mappet.svg" alt="MAPPET: plataforma para achar e reencontrar pets perdidos" width="49%"></a>
+  <a href="https://github.com/KarineF-dev/mappet"><img src="./assets/card_mappet.svg" alt="MAPPET: plataforma para achar e reencontrar pets perdidos" width="49%"></a>
   <a href="https://github.com/KarineF-dev/pokemart"><img src="./assets/item_pokemart.svg" alt="PokéMart: loja virtual em Angular" width="49%"></a>
 </p>
 
