@@ -31,14 +31,14 @@
 <img src="./assets/estatisticas.svg" alt="Estatísticas de treinadora" width="100%">
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=KarineF-dev&show_icons=true&hide_title=true&hide_border=true&border_radius=0&bg_color=0A1328&text_color=DBE9FF&icon_color=FFD98A" alt="Estatísticas do GitHub" height="160" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=KarineF-dev&layout=compact&hide_title=true&hide_border=true&border_radius=0&bg_color=0A1328&text_color=DBE9FF" alt="Linguagens mais usadas" height="200" />
-</p>
+
+   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=KarineF-dev&layout=compact&hide_title=true&hide_border=true&border_radius=0&bg_color=0A1328&text_color=DBE9FF" alt="Linguagens mais usadas" height="195" />
 
 <br>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/149.gif" alt="Dragonite animado" height="110">
 </p>
+ 
 
 <img src="./assets/footer.svg" alt="Obrigada pela visita, treinador(a)! Até a próxima captura" width="100%">
