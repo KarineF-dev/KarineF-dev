@@ -19,11 +19,11 @@ PAL = {
     'L': '#7fb2ff',  # detalhe da jaqueta
     'W': '#eef5ff',  # camiseta
     'P': '#1b2f63',  # calça
-    'D': '#5fa8ff',  # dragão
-    'd': '#3d7fd6',  # sombra do dragão
-    'C': '#fff1c8',  # barriga
-    'Y': '#ffd98a',  # chifre
-    'w': '#9fd1ff',  # asa
+    'D': '#f7b84b',  # dragão
+    'd': '#d98a2b',  # sombra do dragão
+    'C': '#fff0c2',  # barriga
+    'Y': '#fff6dc',  # chifre
+    'w': '#7fd6c8',  # asa
 }
 
 TRAINER_A = [
