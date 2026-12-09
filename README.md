@@ -35,6 +35,9 @@
    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=KarineF-dev&layout=compact&hide_title=true&hide_border=true&border_radius=0&bg_color=0A1328&text_color=DBE9FF" alt="Linguagens mais usadas" height="195" />
 
 <br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KarineF-dev/KarineF-dev/output-trilha/trilha.svg" alt="Treinadora e dragãozinho andando pelas minhas contribuições" width="100%">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/149.gif" alt="Dragonite animado" height="110">
