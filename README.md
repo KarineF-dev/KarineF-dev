@@ -6,11 +6,46 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/karine-figueiredo-758586201/"><img src="./assets/btn_linkedin.svg" alt="LinkedIn" width="210"></a>
   <a href="mailto:karinefigueiredo.dev@gmail.com"><img src="./assets/btn_email.svg" alt="Email" width="210"></a>
-  <a href="https://www.instagram.com/krn.cf"><img src="./assets/btn_instagram.svg" alt="Instagram" width="210"></a>
+
 </p>
 
 <br>
 
+<img src="./assets/sobre.svg" alt="Sobre mim" width="100%">
+
+**Uso dados e IA para resolver problemas de negócio, com segurança desde o início.**
+
+Sou estudante de Análise e Desenvolvimento de Sistemas na FATEC Ipiranga, em São Paulo, com foco em Dados, Inteligência Artificial e Cibersegurança.
+
+O que marca o meu trabalho:
+
+- **Negócio antes do código:** levanto requisitos e entendo o objetivo do projeto antes de escolher a solução técnica, com base em Engenharia de Software e metodologias ágeis.
+- **Dados e IA aplicados:** desenvolvi um detector de fraudes em transações financeiras com Machine Learning e explicabilidade (SHAP), e um agente de IA em Python que executa tarefas financeiras a partir de linguagem natural.
+- **Segurança como prioridade:** no Mappet, projeto integrador em Java e Oracle, implementei armazenamento de senhas com BCrypt e um plano de segurança para a aplicação.
+- **Desenvolvimento completo:** experiência com Java (MVC e DAO), Python, SQL e Angular/TypeScript.
+- **Formação complementar:** Bootcamp Bradesco GenAI, Dados e Cibersegurança (DIO).
+
+Busco oportunidades de estágio em Dados, IA ou Cibersegurança.
+
+📫 [LinkedIn](https://www.linkedin.com/in/karine-figueiredo-758586201/) · karinefigueiredo.dev@gmail.com
+
+<details>
+<summary>🇺🇸 English version</summary>
+
+**I use data and AI to solve business problems, with security built in from the start.**
+
+I'm a Systems Analysis and Development student at FATEC Ipiranga in São Paulo, focused on Data, AI and Cybersecurity.
+
+What defines my work:
+
+- **Business before code:** I gather requirements and understand project goals before choosing a technical solution, drawing on Software Engineering and agile methodologies.
+- **Applied data and AI:** built a fraud detection system for financial transactions using Machine Learning with SHAP explainability, and a Python AI agent that performs financial tasks from natural-language requests.
+- **Security first:** in Mappet, a Java and Oracle capstone project, I implemented BCrypt password hashing and an application security plan.
+- **Full-stack experience:** Java (MVC/DAO), Python, SQL and Angular/TypeScript.
+- **Additional training:** Bradesco GenAI, Data and Cybersecurity Bootcamp (DIO).
+
+Open to internship opportunities in Data, AI or Cybersecurity.
+</details>
 <img src="./assets/inventario.svg" alt="Golpes aprendidos" width="100%">
 <img src="./assets/golpes.svg" alt="Java, Python e SQL" width="100%">
 
