@@ -62,14 +62,10 @@ Open to internship opportunities in Data, AI or Cybersecurity.
 <br><br>
 
 <img src="./assets/insignias.svg" alt="Insígnias" width="100%">
-<a href="https://web.dio.me/track/bradesco-dados-ciberseguranca-genai"><img src="./assets/insignia_genia.svg" alt="Bootcamp Bradesco GenAI, Dados e Cyber (DIO)" width="100%"></a>
+<img src="./assets/insignias_bootcamps.svg" alt="Bootcamps DIO, 2 de 8 insígnias: Bradesco GenAI, Dados e Cyber (52h) e Itaú Java com Inteligência Artificial (45h)" width="100%">
 <p align="right">
-  <a href="./assets/certificado-genai-dio.pdf"><img src="./assets/btn_cert.svg" alt="Ver certificado" width="316"></a>
-</p>
-
-<a href="https://www.dio.me/bootcamp/itau-java-com-inteligencia-artificial"><img src="./assets/insignia_java.svg" alt="Bootcamp Itaú Java com Inteligência Artificial (DIO)" width="100%"></a>
-<p align="right">
-  <a href="./assets/certificado-java-ia-dio.pdf"><img src="./assets/btn_cert.svg" alt="Ver certificado do bootcamp de Java com IA" width="316"></a>
+  <a href="./assets/certificado-genai-dio.pdf"><img src="./assets/btn_cert_genai.svg" alt="Ver certificado GenAI, Dados e Cyber" width="316"></a>
+  <a href="./assets/certificado-java-ia-dio.pdf"><img src="./assets/btn_cert_java.svg" alt="Ver certificado Java com IA" width="316"></a>
 </p>
 
 <img src="./assets/estatisticas.svg" alt="Estatísticas de treinadora" width="100%">
