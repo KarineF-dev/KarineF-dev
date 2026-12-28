@@ -23,7 +23,7 @@ O que marca o meu trabalho:
 - **Dados e IA aplicados:** desenvolvi um detector de fraudes em transações financeiras com Machine Learning e explicabilidade (SHAP), e um agente de IA em Python que executa tarefas financeiras a partir de linguagem natural.
 - **Segurança como prioridade:** no Mappet, projeto integrador em Java e Oracle, implementei armazenamento de senhas com BCrypt e um plano de segurança para a aplicação.
 - **Desenvolvimento completo:** experiência com Java (MVC e DAO), Python, SQL e Angular/TypeScript.
-- **Formação complementar:** Bootcamp Bradesco GenAI, Dados e Cibersegurança (DIO).
+- **Formação complementar:** Bootcamp Itaú Java com Inteligência Artificial (DIO) e Bootcamp Bradesco GenAI, Dados e Cibersegurança (DIO).
 
 Busco oportunidades de estágio em Dados, IA ou Cibersegurança.
 
@@ -42,7 +42,7 @@ What defines my work:
 - **Applied data and AI:** built a fraud detection system for financial transactions using Machine Learning with SHAP explainability, and a Python AI agent that performs financial tasks from natural-language requests.
 - **Security first:** in Mappet, a Java and Oracle capstone project, I implemented BCrypt password hashing and an application security plan.
 - **Full-stack experience:** Java (MVC/DAO), Python, SQL and Angular/TypeScript.
-- **Additional training:** Bradesco GenAI, Data and Cybersecurity Bootcamp (DIO).
+- **Additional training:** Itaú Java with Artificial Intelligence Bootcamp (DIO) and Bradesco GenAI, Data and Cybersecurity Bootcamp (DIO).
 
 Open to internship opportunities in Data, AI or Cybersecurity.
 </details>
@@ -65,6 +65,11 @@ Open to internship opportunities in Data, AI or Cybersecurity.
 <a href="https://web.dio.me/track/bradesco-dados-ciberseguranca-genai"><img src="./assets/insignia_genia.svg" alt="Bootcamp Bradesco GenAI, Dados e Cyber (DIO)" width="100%"></a>
 <p align="right">
   <a href="./assets/certificado-genai-dio.pdf"><img src="./assets/btn_cert.svg" alt="Ver certificado" width="316"></a>
+</p>
+
+<a href="https://www.dio.me/bootcamp/itau-java-com-inteligencia-artificial"><img src="./assets/insignia_java.svg" alt="Bootcamp Itaú Java com Inteligência Artificial (DIO)" width="100%"></a>
+<p align="right">
+  <a href="./assets/certificado-java-ia-dio.pdf"><img src="./assets/btn_cert.svg" alt="Ver certificado do bootcamp de Java com IA" width="316"></a>
 </p>
 
 <img src="./assets/estatisticas.svg" alt="Estatísticas de treinadora" width="100%">
